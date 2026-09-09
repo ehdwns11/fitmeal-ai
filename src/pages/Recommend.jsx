@@ -38,7 +38,7 @@ const handleRecommend = async () => {
   }
 
   try {
-    const response = await fetch("http://localhost:5000/recommendations", {
+   const response = await fetch("https://fitmeal-ai-production.up.railway.app/recommendations", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

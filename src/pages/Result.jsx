@@ -149,7 +149,7 @@ const saveMeals = async () => {
   if (!user) return;
 
   try {
-    await fetch(`http://localhost:5000/recommendations/${user.id}/meals`, {
+    await fetch(`https://fitmeal-ai-production.up.railway.app/recommendations/${user.id}/meals`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",

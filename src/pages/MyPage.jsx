@@ -84,7 +84,7 @@ if (latestRecommendation?.goal === "감량") {
    useEffect(() => {
   if (!user) return;
 
-  fetch(`http://localhost:5000/recommendations/${user.id}/latest`)
+ fetch(`https://fitmeal-ai-production.up.railway.app/recommendations/${user.id}/latest`)
     .then((response) => {
       if (!response.ok) {
         throw new Error("추천 기록을 불러오지 못했습니다.");
